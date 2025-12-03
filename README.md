@@ -1,5 +1,5 @@
-# 💫 About Me:
-I'm Currently learning languages that helps<br>Me Code The Idea that came from Curiosity.<br>Fun Fact : <br>What keeps me Excited is either Music or <br>The Universe.
+# 💫 About Me: 
+Curiosity Compiler 
 
 
 ## 🌐 Socials:
