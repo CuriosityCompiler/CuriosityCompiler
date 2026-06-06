@@ -1,5 +1,5 @@
 # About Me: 
-Curiosity Compiler 
+Turning Curiosity into codes That Actually Matters
 
 
 ## 🌐 Socials:
